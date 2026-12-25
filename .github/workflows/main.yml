@@ -9,5 +9,5 @@ jobs:
       filename: ${{ steps.filename.outputs.filename }}
     steps:
       - uses: actions/checkout@v7
-      - uses: jdx/mise-action@v5.2.10
+      - uses: jdx/mise-action@v5.6.2
       - run: mise run build
