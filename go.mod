@@ -5,7 +5,7 @@ go 1.26
 require (
 	github.com/aws/aws-sdk-go-v2 v1.51.1
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.2
-	github.com/digitalocean/godo v1.215.0
+	github.com/digitalocean/godo v1.260.0
 )
 
 require (
