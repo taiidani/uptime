@@ -3,7 +3,7 @@ _.file = ".env"
 CGO_ENABLED = "0"
 
 [tools]
-go = "1.26"
+go = "1.27.5"
 staticcheck = "latest"
 fnox = "latest"
 
